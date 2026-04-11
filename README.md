@@ -3,8 +3,8 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/marcoroesler/)
 [![Website](https://img.shields.io/badge/Website-markgo.dev-4285F4?style=flat-square)](https://markgo.dev)
 
-[<img src="https://api.boot.dev/v1/users/public/c4214263-61b5-40b1-9281-8a452cf6856d/thumbnail" height="200" >](https://www.boot.dev/u/markrosemaker)
-[![LeetCode Stats](https://leetcard.jacoblin.cool/MarkRosemaker?theme=dark)](https://leetcode.com/u/MarkRosemaker/)
+[<img src="https://api.boot.dev/v1/users/public/c4214263-61b5-40b1-9281-8a452cf6856d/thumbnail" height="150" alt="Boot.dev Stats" >](https://www.boot.dev/u/markrosemaker)
+[<img src="https://leetcard.jacoblin.cool/MarkRosemaker?theme=dark" height="150" alt="LeetCode Stats" >](https://leetcode.com/u/MarkRosemaker/)
 
 Welcome to my GitHub profile! I'm a skilled and passionate Go programmer, dedicated to building high-quality software and contributing to the open-source community. Here, you'll find a collection of my public repositories, showcasing my work and contributions.
 
