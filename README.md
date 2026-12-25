@@ -6,17 +6,19 @@
 [<img src="https://api.boot.dev/v1/users/public/c4214263-61b5-40b1-9281-8a452cf6856d/thumbnail" height="150" alt="Boot.dev Stats" >](https://www.boot.dev/u/markrosemaker)
 [<img src="https://leetcard.jacoblin.cool/MarkRosemaker?theme=dark" height="150" alt="LeetCode Stats" >](https://leetcode.com/u/MarkRosemaker/)
 
-Welcome to my GitHub profile! I'm a skilled and passionate Go programmer, dedicated to building high-quality software and contributing to the open-source community. Here, you'll find a collection of my public repositories, showcasing my work and contributions.
-
 ## About Me
 
-- 🌱 I’m currently learning and exploring advanced Go programming techniques.
-- 💼 I'm looking for new opportunities to apply my skills and contribute to impactful projects.
-- 💬 Ask me about Go, software development, and open-source contributions.
+Welcome to my GitHub profile! I'm a Go programmer, dedicated to building high-quality software and contributing to the open-source community. Here, you'll find a collection of my public repositories, showcasing my work and contributions.
+
+💼 I'm looking for new opportunities to apply my skills and contribute to impactful projects: find me on [LinkedIn](https://linkedin.com/in/marcoroesler) or through [my website](https://markgo.dev/contact).
+
+💬 Ask me about Go, software development, and open-source contributions.
 
 ## What I'm building
 
-Most of what you'll find here is a toolchain that turns an API, documented or not, into a typed Go client: it records real calls, infers an OpenAPI specification from them, and generates the code and its tests. The [API libraries](#api-libraries-for-go) are what it produces, and a robot of my own keeps every repository maintained. All of it is free to use in your own work.
+Most of what you'll find here is a toolchain that turns an API, documented or not, into a typed Go client: it records real calls, infers an OpenAPI specification from them, and generates the code and its tests. The [API libraries](#api-libraries-for-go) are what it produces, and a robot of my own keeps all 129 of my repositories maintained, across three GitHub accounts, unattended. All of it is free to use in your own work.
+
+Much of what I build is private, too, such as the Telegram bot that reports each of that robot's runs, and the apps built on these libraries.
 
 ## From real traffic to a typed Go client
 
@@ -28,6 +30,12 @@ Most of what you'll find here is a toolchain that turns an API, documented or no
 | Edit | [openapi-edit](https://github.com/MarkRosemaker/openapi-edit), [openapi-compare](https://github.com/MarkRosemaker/openapi-compare) | Renames a schema and every `$ref` to it; tells whether two schemas accept the same JSON. |
 | Generate | [openapi-codegen](https://github.com/MarkRosemaker/openapi-codegen) | Generates idiomatic Go: types, a typed HTTP client, an `http.Handler` server scaffold, and tests. |
 
+To generate a client of your own:
+
+```sh
+go get -tool github.com/MarkRosemaker/openapi-codegen/cmd/openapi-codegen
+```
+
 Underneath it all is [openapi](https://github.com/MarkRosemaker/openapi), which parses, validates, formats and writes OpenAPI specifications in Go. For WebSocket APIs, the same idea is growing for AsyncAPI: [asyncapi](https://github.com/MarkRosemaker/asyncapi), [asyncapi-enrich](https://github.com/MarkRosemaker/asyncapi-enrich) and [asyncapi-flatten](https://github.com/MarkRosemaker/asyncapi-flatten).
 
 ## API libraries for Go
@@ -38,6 +46,10 @@ Underneath it all is [openapi](https://github.com/MarkRosemaker/openapi), which 
 - **Testable code of your own.** A library comes with a fake of its API, so your tests run against the real client without touching the network.
 - **Not only for Go.** Each ships its OpenAPI specification on its own, for any language's generator.
 
+```sh
+go get github.com/go-api-libs/notion/pkg/notion
+```
+
 ## Maintained by a robot
 
 [devtool](https://github.com/MarkRosemaker/devtool) brings every repository here up to a standard and keeps it there. It writes each one's README, Makefile and CI, and updates its dependencies every six hours. It also formats, lints and tests each repository, and commits what changed. Each public repository is held to 80% test coverage. Its machinery is [devtool-engine](https://github.com/MarkRosemaker/devtool-engine), kept apart so that you can build a devtool of your own on it: give it your own tasks, and it applies them to your repositories, testing, committing and pushing what they change. [gorepo](https://github.com/MarkRosemaker/gorepo) and [ghrepo](https://github.com/MarkRosemaker/ghrepo) handle the Go and GitHub side.
@@ -47,10 +59,9 @@ Underneath it all is [openapi](https://github.com/MarkRosemaker/openapi), which 
 - [errpath](https://github.com/MarkRosemaker/errpath): error messages that say where in a data structure the problem is, such as `components.schemas["Pet"].allOf[0]: invalid schema`.
 - [ordmap](https://github.com/MarkRosemaker/ordmap): a map that keeps its keys in the order they were added, so a JSON file read and written back keeps its order.
 - [jsonutil](https://github.com/MarkRosemaker/jsonutil): JSON in the form an API uses, such as dates as Unix time and durations as seconds, for `encoding/json/v2`.
-- [yaml](https://github.com/MarkRosemaker/yaml), [json2yaml](https://github.com/MarkRosemaker/json2yaml), [yaml2json](https://github.com/MarkRosemaker/yaml2json): YAML the way `encoding/json/v2` does JSON, keeping key order.
 - [sharded](https://github.com/MarkRosemaker/sharded): a concurrent map over 256 shards, so goroutines seldom wait for each other.
-- [oauth2local](https://github.com/MarkRosemaker/oauth2local): signs a person in to a service such as Google from a command-line program.
-- [fsutil](https://github.com/MarkRosemaker/fsutil), [iowriters](https://github.com/MarkRosemaker/iowriters), [tagjson](https://github.com/MarkRosemaker/tagjson), [logutil](https://github.com/MarkRosemaker/logutil): small helpers for files, writers, struct tags and logging.
+
+And [more](https://github.com/MarkRosemaker?tab=repositories), for YAML, files, writers and signing in from the command line.
 
 And for practice: [my LeetCode solutions](https://github.com/MarkRosemaker/leetcode), each with the problem text and table tests, on [LeetCode's data structures for Go](https://github.com/MarkRosemaker/leetcode-ds).
 
