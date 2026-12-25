@@ -6,7 +6,17 @@
 [<img src="https://api.boot.dev/v1/users/public/c4214263-61b5-40b1-9281-8a452cf6856d/thumbnail" height="150" alt="Boot.dev Stats" >](https://www.boot.dev/u/markrosemaker)
 [<img src="https://leetcard.jacoblin.cool/MarkRosemaker?theme=dark" height="150" alt="LeetCode Stats" >](https://leetcode.com/u/MarkRosemaker/)
 
-I write Go. Most of what you'll find here is a toolchain that turns an API, documented or not, into a typed Go client: it records real calls, infers an OpenAPI specification from them, and generates the code and its tests. The [API libraries](#api-libraries-for-go) are what it produces. A robot of my own keeps every repository maintained.
+Welcome to my GitHub profile! I'm a skilled and passionate Go programmer, dedicated to building high-quality software and contributing to the open-source community. Here, you'll find a collection of my public repositories, showcasing my work and contributions.
+
+## About Me
+
+- 🌱 I’m currently learning and exploring advanced Go programming techniques.
+- 💼 I'm looking for new opportunities to apply my skills and contribute to impactful projects.
+- 💬 Ask me about Go, software development, and open-source contributions.
+
+## What I'm building
+
+Most of what you'll find here is a toolchain that turns an API, documented or not, into a typed Go client: it records real calls, infers an OpenAPI specification from them, and generates the code and its tests. The [API libraries](#api-libraries-for-go) are what it produces, and a robot of my own keeps every repository maintained. All of it is free to use in your own work.
 
 ## From real traffic to a typed Go client
 
@@ -22,29 +32,15 @@ Underneath it all is [openapi](https://github.com/MarkRosemaker/openapi), which 
 
 ## API libraries for Go
 
-[go-api-libs](https://github.com/go-api-libs) holds the Go clients that toolchain generates. Each is generated from real requests and responses and tested against them, and each ships its OpenAPI specification on its own, for any language's generator.
+[go-api-libs](https://github.com/go-api-libs) holds the Go clients that toolchain generates, for APIs such as [Notion](https://github.com/go-api-libs/notion), [TMDB](https://github.com/go-api-libs/themoviedb) and [Toggl](https://github.com/go-api-libs/toggl). Where a handwritten client guesses, these know:
 
-[Notion](https://github.com/go-api-libs/notion) ·
-[Toggl](https://github.com/go-api-libs/toggl) ·
-[Habitica](https://github.com/go-api-libs/habitica) ·
-[TMDB](https://github.com/go-api-libs/themoviedb) ·
-[PixelLab](https://github.com/go-api-libs/pixellab) ·
-[Retro Diffusion](https://github.com/go-api-libs/retrodiffusion) ·
-[pkg.go.dev](https://github.com/go-api-libs/go-pkgsite) ·
-[RDAP](https://github.com/go-api-libs/rdap) ·
-[OpenSky Network](https://github.com/go-api-libs/opensky-network) ·
-[GamerPower](https://github.com/go-api-libs/gamerpower) ·
-[Free Public APIs](https://github.com/go-api-libs/freepublicapis) ·
-[Planomy](https://github.com/go-api-libs/planomy) ·
-[BelkaVPN](https://github.com/go-api-libs/belkavpn) ·
-[Remote OK](https://github.com/go-api-libs/remote-ok-jobs) ·
-[Jobicy](https://github.com/go-api-libs/jobicy)
-
-More are on the way, one API at a time.
+- **Typed from real answers.** The types come from what the API actually sent back, not only from what its documentation says, and the recorded calls are replayed in the library's tests.
+- **Testable code of your own.** A library comes with a fake of its API, so your tests run against the real client without touching the network.
+- **Not only for Go.** Each ships its OpenAPI specification on its own, for any language's generator.
 
 ## Maintained by a robot
 
-[devtool](https://github.com/MarkRosemaker/devtool) brings every repository here up to a standard and keeps it there. It writes each one's README, Makefile and CI, and updates its dependencies every six hours. It also formats, lints and tests each repository, and commits what changed. Each public repository is held to 80% test coverage. The machinery behind it is [devtool-engine](https://github.com/MarkRosemaker/devtool-engine), and [gorepo](https://github.com/MarkRosemaker/gorepo) and [ghrepo](https://github.com/MarkRosemaker/ghrepo) handle the Go and GitHub side.
+[devtool](https://github.com/MarkRosemaker/devtool) brings every repository here up to a standard and keeps it there. It writes each one's README, Makefile and CI, and updates its dependencies every six hours. It also formats, lints and tests each repository, and commits what changed. Each public repository is held to 80% test coverage. Its machinery is [devtool-engine](https://github.com/MarkRosemaker/devtool-engine), kept apart so that you can build a devtool of your own on it: give it your own tasks, and it applies them to your repositories, testing, committing and pushing what they change. [gorepo](https://github.com/MarkRosemaker/gorepo) and [ghrepo](https://github.com/MarkRosemaker/ghrepo) handle the Go and GitHub side.
 
 ## Small Go packages
 
@@ -58,9 +54,8 @@ More are on the way, one API at a time.
 
 And for practice: [my LeetCode solutions](https://github.com/MarkRosemaker/leetcode), each with the problem text and table tests, on [LeetCode's data structures for Go](https://github.com/MarkRosemaker/leetcode-ds).
 
-## About me
+## Get in Touch
 
-- 💼 I'm looking for new opportunities to apply my skills and contribute to impactful projects.
-- 💬 Ask me about Go, code generation, OpenAPI, and automating the boring parts of software.
+[LinkedIn](https://linkedin.com/in/marcoroesler) · [Contact](https://markgo.dev/contact)
 
-[Get in touch](https://markgo.dev/contact).
+Thanks for visiting my profile! Feel free to explore my repositories and get in touch if you'd like to collaborate or learn more about my work.
