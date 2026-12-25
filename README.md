@@ -6,44 +6,61 @@
 [<img src="https://api.boot.dev/v1/users/public/c4214263-61b5-40b1-9281-8a452cf6856d/thumbnail" height="150" alt="Boot.dev Stats" >](https://www.boot.dev/u/markrosemaker)
 [<img src="https://leetcard.jacoblin.cool/MarkRosemaker?theme=dark" height="150" alt="LeetCode Stats" >](https://leetcode.com/u/MarkRosemaker/)
 
-Welcome to my GitHub profile! I'm a skilled and passionate Go programmer, dedicated to building high-quality software and contributing to the open-source community. Here, you'll find a collection of my public repositories, showcasing my work and contributions.
+I write Go. Most of what you'll find here is a toolchain that turns an API, documented or not, into a typed Go client: it records real calls, infers an OpenAPI specification from them, and generates the code and its tests. The [API libraries](#api-libraries-for-go) are what it produces. A robot of my own keeps every repository maintained.
 
-## About Me
+## From real traffic to a typed Go client
 
-- 🌱 I’m currently learning and exploring advanced Go programming techniques.
+| Step | Repository | What it does |
+|---|---|---|
+| Record | [cassette](https://github.com/MarkRosemaker/cassette) | Records HTTP calls as JSON cassettes and replays them in tests, with credentials masked before anything is written. |
+| Infer | [openapi-enrich](https://github.com/MarkRosemaker/openapi-enrich) | Builds up an OpenAPI specification from observed traffic: paths, parameters, bodies, response schemas and string formats. |
+| Shape | [openapi-flatten](https://github.com/MarkRosemaker/openapi-flatten), [openapi-compress](https://github.com/MarkRosemaker/openapi-compress), [openapi-merge](https://github.com/MarkRosemaker/openapi-merge) | Names every inline schema, merges the duplicates, and reconciles schemas inferred from separate samples. |
+| Edit | [openapi-edit](https://github.com/MarkRosemaker/openapi-edit), [openapi-compare](https://github.com/MarkRosemaker/openapi-compare) | Renames a schema and every `$ref` to it; tells whether two schemas accept the same JSON. |
+| Generate | [openapi-codegen](https://github.com/MarkRosemaker/openapi-codegen) | Generates idiomatic Go: types, a typed HTTP client, an `http.Handler` server scaffold, and tests. |
+
+Underneath it all is [openapi](https://github.com/MarkRosemaker/openapi), which parses, validates, formats and writes OpenAPI specifications in Go. For WebSocket APIs, the same idea is growing for AsyncAPI: [asyncapi](https://github.com/MarkRosemaker/asyncapi), [asyncapi-enrich](https://github.com/MarkRosemaker/asyncapi-enrich) and [asyncapi-flatten](https://github.com/MarkRosemaker/asyncapi-flatten).
+
+## API libraries for Go
+
+[go-api-libs](https://github.com/go-api-libs) holds the Go clients that toolchain generates. Each is generated from real requests and responses and tested against them, and each ships its OpenAPI specification on its own, for any language's generator.
+
+[Notion](https://github.com/go-api-libs/notion) ·
+[Toggl](https://github.com/go-api-libs/toggl) ·
+[Habitica](https://github.com/go-api-libs/habitica) ·
+[TMDB](https://github.com/go-api-libs/themoviedb) ·
+[PixelLab](https://github.com/go-api-libs/pixellab) ·
+[Retro Diffusion](https://github.com/go-api-libs/retrodiffusion) ·
+[pkg.go.dev](https://github.com/go-api-libs/go-pkgsite) ·
+[RDAP](https://github.com/go-api-libs/rdap) ·
+[OpenSky Network](https://github.com/go-api-libs/opensky-network) ·
+[GamerPower](https://github.com/go-api-libs/gamerpower) ·
+[Free Public APIs](https://github.com/go-api-libs/freepublicapis) ·
+[Planomy](https://github.com/go-api-libs/planomy) ·
+[BelkaVPN](https://github.com/go-api-libs/belkavpn) ·
+[Remote OK](https://github.com/go-api-libs/remote-ok-jobs) ·
+[Jobicy](https://github.com/go-api-libs/jobicy)
+
+More are on the way, one API at a time.
+
+## Maintained by a robot
+
+[devtool](https://github.com/MarkRosemaker/devtool) brings every repository here up to a standard and keeps it there. It writes each one's README, Makefile and CI, and updates its dependencies every six hours. It also formats, lints and tests each repository, and commits what changed. Each public repository is held to 80% test coverage. The machinery behind it is [devtool-engine](https://github.com/MarkRosemaker/devtool-engine), and [gorepo](https://github.com/MarkRosemaker/gorepo) and [ghrepo](https://github.com/MarkRosemaker/ghrepo) handle the Go and GitHub side.
+
+## Small Go packages
+
+- [errpath](https://github.com/MarkRosemaker/errpath): error messages that say where in a data structure the problem is, such as `components.schemas["Pet"].allOf[0]: invalid schema`.
+- [ordmap](https://github.com/MarkRosemaker/ordmap): a map that keeps its keys in the order they were added, so a JSON file read and written back keeps its order.
+- [jsonutil](https://github.com/MarkRosemaker/jsonutil): JSON in the form an API uses, such as dates as Unix time and durations as seconds, for `encoding/json/v2`.
+- [yaml](https://github.com/MarkRosemaker/yaml), [json2yaml](https://github.com/MarkRosemaker/json2yaml), [yaml2json](https://github.com/MarkRosemaker/yaml2json): YAML the way `encoding/json/v2` does JSON, keeping key order.
+- [sharded](https://github.com/MarkRosemaker/sharded): a concurrent map over 256 shards, so goroutines seldom wait for each other.
+- [oauth2local](https://github.com/MarkRosemaker/oauth2local): signs a person in to a service such as Google from a command-line program.
+- [fsutil](https://github.com/MarkRosemaker/fsutil), [iowriters](https://github.com/MarkRosemaker/iowriters), [tagjson](https://github.com/MarkRosemaker/tagjson), [logutil](https://github.com/MarkRosemaker/logutil): small helpers for files, writers, struct tags and logging.
+
+And for practice: [my LeetCode solutions](https://github.com/MarkRosemaker/leetcode), each with the problem text and table tests, on [LeetCode's data structures for Go](https://github.com/MarkRosemaker/leetcode-ds).
+
+## About me
+
 - 💼 I'm looking for new opportunities to apply my skills and contribute to impactful projects.
-- 💬 Ask me about Go, software development, and open-source contributions.
+- 💬 Ask me about Go, code generation, OpenAPI, and automating the boring parts of software.
 
-## Featured Projects
-
-- [openapi](https://github.com/MarkRosemaker/openapi?tab=readme-ov-file#badges): Tools for parsing, formatting, validating, and programmatically enhancing OpenAPI specifications in Go.
-- [errpath](https://github.com/MarkRosemaker/errpath): Creates detailed error paths, enabling users to generate comprehensive and helpful error messages, such as `components.schemas["Pet"].allOf[0]: invalid schema`, when traversing complex data structures.
-- [jsonutil](https://github.com/MarkRosemaker/jsonutil): Custom [JSON v2](https://pkg.go.dev/encoding/json/v2) marshaling and unmarshaling utilities for `time.Duration` and `url.URL` types in Go.
-- [ordmap](https://github.com/MarkRosemaker/ordmap): Provides a generic ordered map implementation, primarily designed for [JSON v2](https://github.com/go-json-experiment/json) marshalling and unmarshalling. Includes helper functions to easily define your own custom ordered maps with minimal boilerplate code.
-- [iowriters](https://github.com/MarkRosemaker/iowriters): A collection of reusable [`io.Writer`](https://pkg.go.dev/io#Writer) implementations for common tasks.
-
-### API Libraries for Go
-
-I develop and maintain comprehensive API libraries for Go, which you can find at [go-api-libs](https://github.com/go-api-libs).
-
-- **OpenAPI Specifications**: Each library includes an OpenAPI file, which is crafted using a combination of official documentation, and enhanced with real sample requests and responses from the API itself. This approach ensures the specifications are exceptionally detailed and comprehensive.
-- **Generation of Efficient Code**: The Go code within these libraries is generated directly from the OpenAPI files, ensuring that the code precisely mirrors the capabilities and structure of the API. This is all made possible by my proprietary generator, which ensures robustness and efficiency in your API calls.
-
-By leveraging these libraries, developers can save time on setup and integration, benefit from up-to-date documentation, and enjoy a streamlined development experience with Go.
-
-Some of the libraries include:
-- [toggl](https://github.com/go-api-libs/toggl)
-- [freepublicapis](https://github.com/go-api-libs/freepublicapis)
-
-Feel free to explore and use these libraries for your projects!
-
-## Get in Touch
-
-<!-- 
-TODO:
-- [LinkedIn]()
-- [Twitter]()
--->
-[Contact](https://markgo.dev/contact)
-
-Thanks for visiting my profile! Feel free to explore my repositories and get in touch if you'd like to collaborate or learn more about my work.
+[Get in touch](https://markgo.dev/contact).
